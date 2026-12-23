@@ -56,6 +56,6 @@ A tuned camera setup with 12 built-in profiles for daylight, portraits, macro sh
 ### Notes
 
 - Built on **AGC 8.4** (`V9.8` — `37fa00e33e`, `2023-08-18`).
-- Originally tuned on a **Realme 3 Pro** (`RMX1851` / `sdm710`, Android 11).
+- Supports all CPUs and Android devices with **Camera2 API (HAL 3)** support.
 - Saves photos at `4000×3000` (back) and `2880×2156` (front), and video at `1080p 30 FPS`.
-- Works on other phones that support AGC 8.4, though you might need to tweak white balance or lens IDs depending on your camera sensors.
+- You might need to tweak white balance or lens IDs depending on your phone's camera sensors.
