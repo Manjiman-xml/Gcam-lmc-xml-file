@@ -10,6 +10,8 @@ Boost detail, clean up low-light noise, and switch between 12 ready-to-shoot col
 
 [Report a bug](https://github.com/Manjiman-xml/Gcam-lmc-xml-file/issues) · [View source](https://github.com/Manjiman-xml/Gcam-lmc-xml-file)
 
+<sub>APK also available in <b># GCam LMC R18</b>: <a href="https://www.dropbox.com/scl/fi/f1wtfoid7thw4v8f2kqsx/gcam.apk?rlkey=rxy3ykbwqs0dgyoconww1pgh9&st=w42evwqr&dl=0">Dropbox</a> · <a href="https://1024terabox.com/s/1qttcHxqijaDtQycByjes2g">TeraBox</a></sub>
+
 </div>
 
 ---
@@ -40,13 +42,16 @@ Boost detail, clean up low-light noise, and switch between 12 ready-to-shoot col
 
 ### Installation
 
-1. Download **`gcam.apk`** and **`riyan-agc84.xml`** from the [Releases](https://github.com/Manjiman-xml/Gcam-lmc-xml-file/releases/latest) page (the XML is also available in [`configs/riyan-agc84.xml`](./configs/riyan-agc84.xml)).
-2. Install **`gcam.apk`** on your Android device (allow *Install unknown apps* if prompted).
-3. Copy **`riyan-agc84.xml`** to:
+1. Download **`gcam.apk`** from the [Releases](https://github.com/Manjiman-xml/Gcam-lmc-xml-file/releases/latest) page or from **`# 𝗚𝗖𝗮𝗺 𝗟𝗠𝗖 𝗥𝟭𝟴 — Download.txt`** via the mirror links below:
+   - **Dropbox:** [Download `gcam.apk` (Dropbox)](https://www.dropbox.com/scl/fi/f1wtfoid7thw4v8f2kqsx/gcam.apk?rlkey=rxy3ykbwqs0dgyoconww1pgh9&st=w42evwqr&dl=0)
+   - **TeraBox:** [Download `gcam.apk` (TeraBox)](https://1024terabox.com/s/1qttcHxqijaDtQycByjes2g)
+2. Download **`riyan-agc84.xml`** from the [Releases](https://github.com/Manjiman-xml/Gcam-lmc-xml-file/releases/latest) page or directly from [`configs/riyan-agc84.xml`](./configs/riyan-agc84.xml).
+3. Install **`gcam.apk`** on your Android device (allow *Install unknown apps* if prompted).
+4. Copy **`riyan-agc84.xml`** to:
    ```text
    /Internal Storage/Download/AGC.8.4/configs/
    ```
-4. Open the camera app, double-tap the dark area beside the shutter button, select **`riyan-agc84.xml`**, and tap **Load**.
+5. Open the camera app, double-tap the dark area beside the shutter button, select **`riyan-agc84.xml`**, and tap **Load**.
 
 ### Compatibility
 
