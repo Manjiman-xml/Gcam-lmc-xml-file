@@ -1,62 +1,56 @@
-# Gcam-lmc-xml-file
-Detail Booster 📈 Color Booster 🎨 De-Noise AI Algorithm 🤖 Low Light Extreme Mode 🌑 HDR Enhancer 🌊 Contrast Optimizer 🔍 Sharpness Refiner 💡
+<div align="center">
 
-🔧 What is GCam LMC?
-Google Camera LMC (by BSG / Urnyx05) is a ported version of Google's Pixel camera app, modded to run on non-Pixel Android devices. LMC 8.4 is one of the most stable and feature-rich builds available for MediaTek Dimensity chipsets. Unlike the stock camera, GCam uses Google's computational photography pipeline — including HDR+, Night Sight, and Astrophotography — to dramatically improve photo quality even on mid-range hardware.
+# GCam LMC XML
 
-📄 About This XML Config
-This XML file is a hand-tuned settings configuration for GCam LMC 8.4 designed specifically for MediaTek Dimensity devices. It unlocks and optimizes four core enhancements:
+**A tuned Google Camera 8.4 APK and multi-profile XML config for Android.**
 
-1. 🔍 Detail Booster
-Sharpens fine textures like fabric, skin pores, leaves, and architectural lines without introducing artificial halos or edge artifacts. Works by tweaking the sharpening pipeline inside GCam's post-processing stack — pushing more detail recovery from RAW data before compression.
+Boost detail, clean up low-light noise, and switch between 12 ready-to-shoot color profiles.
 
-What it does:
+[![Download Android APK](https://img.shields.io/badge/DOWNLOAD-ANDROID%20APK-2ea44f?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Manjiman-xml/Gcam-lmc-xml-file/releases/latest)
 
-Increases local contrast around edges
-Recovers fine texture lost in standard JPEG compression
-Prevents over-smoothing in HDR+ processing
-2. 🎨 Color Booster
-Enhances color saturation, white balance accuracy, and tone mapping so photos look vivid and natural — not washed out like many MediaTek stock cameras. This config pushes the color science closer to what Pixel devices produce natively.
+[Report a bug](https://github.com/Manjiman-xml/Gcam-lmc-xml-file/issues) · [View source](https://github.com/Manjiman-xml/Gcam-lmc-xml-file)
 
-What it does:
+</div>
 
-Boosts saturation in greens, blues, and skin tones selectively
-Corrects the slight warm/yellow tint common in Dimensity ISPs
-Improves shadow color rendering so dark areas retain color instead of going gray
-3. 🤖 De-Noise AI Algorithm
-Uses GCam's built-in multi-frame noise reduction (MFNR) combined with tuned parameters to reduce noise in low-light and high-ISO shots without destroying detail. Unlike aggressive NR that paints over texture with plastic-looking smoothness, this config balances noise suppression with detail retention.
+---
 
-What it does:
+## Features
 
-Captures multiple frames and aligns them before merging (temporal NR)
-Reduces chroma noise (color speckles) more aggressively than luminance noise
-Preserves edge sharpness while smoothing flat surfaces like walls and skies
-Works best with Night Sight enabled; also improves daytime shadows
+| Image & Color | Low-Light & HDR | Profiles & Controls |
+| :--- | :--- | :--- |
+| Detail booster with custom sharpness and edge tuning | Extreme Night Sight stacking (up to 20 frames) | 12 built-in libpatcher color and style profiles |
+| Full-resolution JPEG (100% quality) with P3 wide color | Forced Astrophotography mode for night skies | Dedicated front and back lens presets |
+| LUT noise reduction and chroma/luma denoising | Highlight fix and HDR+ frame optimization | Manual focus slider with near, median, far, and infinity presets |
+| Contrast, saturation, and custom AWB color transforms | 1080p 30 FPS video and 4K Timelapse with Audio Zoom | Hexagon DSP and OIS enabled for steadier handheld shots |
 
-4. 🌑 Low Light Extreme Mode
-Activates an aggressive Night Sight profile tuned for very dark environments — indoor low-light, nighttime outdoor scenes, and candle-lit settings. This mode extends exposure time, increases frame count for merging, and dials up the RAW processing to pull detail out of near-darkness.
+### Profiles
 
-What it does:
+- `MOONLIT NIGHT` — Balanced low-light exposure with strong highlight protection and low noise.
+- `SUPER NIGHT` — Brighter night processing with lifted shadows and vivid color.
+- `SUNSET & NATURE` — Warm golden-hour tones with enhanced shadow compensation and contrast.
+- `MACRO LENS` — Boosted close-up sharpening and clarity for crisp subject detail.
+- `SKY BLUE` — Enhanced cyan and blue skies paired with rich green foliage.
+- `DSLR MAX` — High-clarity portrait and everyday shooting with custom color transforms.
+- `AQUA SKY` — Punchy outdoor look with crisp edge sharpness and lifted blues.
+- `HD COLOR` — High-saturation daylight profile for vibrant street and landscape shots.
+- `GREEN PARK` / `BEAUTY SELFIE` — Natural greens on the rear camera and softened skin tuning on the front camera.
+- `PIXEL COLOR` — True-to-life Pixel-inspired color rendition with balanced CCT white balance.
+- `RED APPLE` — Accentuated warm reds with deep contrast and clean denoising.
+- `BLACK STYLE` — High-contrast moody style with deep blacks and subtle vignette.
 
-Forces longer exposure windows for maximum light capture
-Increases the number of frames merged for better SNR (Signal-to-Noise Ratio)
-Reduces motion compensation sensitivity slightly for static subjects (tripod/resting shots)
-Enhances shadow lift while controlling highlight blowout
-Best used for static scenes — moving subjects will ghost/blur
+### Installation
 
------------------------------------------------------------------------
-GCAM LMC COMPATIBILITY BY SERIES
------------------------------------------------------------------------
-Series                  GCam LMC Support   Notes
-----------------------  -----------------  -------------------------------------------
-Dimensity 9000-9300     Full               HAL3 supported, best results
-Dimensity 8000-8300     Full               HAL3 supported
-Dimensity 7000-7300     Full               Use MTK XML configs
-Dimensity 6000-6300     Partial            Limited AWB tuning
-Helio G99 / G96         Full               Best 4G Helio for GCam
-Helio G88 / G85         Partial            Night Sight works, limited RAW
-Helio P / A series      Limited            HAL3 may not be exposed by OEM
+1. Download **`gcam.apk`** and **`riyan-agc84.xml`** from the [Releases](https://github.com/Manjiman-xml/Gcam-lmc-xml-file/releases/latest) page (the XML is also available in [`configs/riyan-agc84.xml`](./configs/riyan-agc84.xml)).
+2. Install **`gcam.apk`** on your Android device (allow *Install unknown apps* if prompted).
+3. Copy **`riyan-agc84.xml`** to:
+   ```text
+   /Internal Storage/Download/AGC.8.4/configs/
+   ```
+4. Open the camera app, double-tap the dark area beside the shutter button, select **`riyan-agc84.xml`**, and tap **Load**.
 
-=======================================================================
+### Compatibility
 
-
+- **GCam base:** AGC 8.4 (`V9.8` — `37fa00e33e`, `2023-08-18`).
+- **Tuned reference device:** Realme 3 Pro (`RMX1851` / `sdm710`, Android 11).
+- **Photo & video output:** `4000×3000` rear / `2880×2156` front at JPEG quality `100`; `1080p @ 30 FPS` video and 4K Timelapse.
+- Works on other compatible Android devices running AGC 8.4, though white balance and auxiliary lens settings may need minor adjustment per phone.
