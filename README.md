@@ -6,7 +6,7 @@
 
 Boost detail, clean up low-light noise, and switch between 12 ready-to-shoot color profiles.
 
-[![Download Android APK](https://img.shields.io/badge/DOWNLOAD-ANDROID%20APK-2ea44f?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Manjiman-xml/Gcam-lmc-xml-file/releases/latest)
+[![Download Android APK](https://img.shields.io/badge/DOWNLOAD-ANDROID%20APK-2ea44f?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Manjiman-xml/Gcam-lmc-xml-file/blob/main/%23%20%F0%9D%97%9A%F0%9D%97%96%F0%9D%97%AE%F0%9D%97%BA%20%F0%9D%97%9F%F0%9D%97%A0%F0%9D%97%96%20%F0%9D%97%A5%F0%9D%9F%AD%F0%9D%9F%B4%20%E2%80%94%20Download.txt)
 
 [Report a bug](https://github.com/Manjiman-xml/Gcam-lmc-xml-file/issues) · [View source](https://github.com/Manjiman-xml/Gcam-lmc-xml-file)
 
